@@ -115,12 +115,12 @@ Looking for something to build? Check out [the suggestions list][suggestions].
 * [argus](https://github.com/Pevensie/argus) ⭐ 31 | 🐛 1 | 🌐 Gleam | 📅 2026-08-28 - [📚](https://hexdocs.pm/argus/) - Argon2 password hashing library for Gleam, based on the reference C implementation.
 * [kryptos](https://github.com/jtdowney/kryptos) ⭐ 20 | 🐛 1 | 🌐 Gleam | 📅 2026-11-12 - [📚](https://hexdocs.pm/kryptos/) - Comprehensive cryptography with AEAD ciphers, key derivation, and digital signatures for Erlang and JavaScript
 * [beecrypt](https://github.com/lpil/beecrypt) ⭐ 12 | 🐛 1 | 🌐 Gleam | 📅 2025-05-14 - [📚](https://hexdocs.pm/beecrypt/) - Buzzing Gleam bindings to the Erlang bcrypt hashing library
-* [acumen](https://github.com/jtdowney/acumen) ⭐ 6 | 🐛 0 | 🌐 Gleam | 📅 2026-11-12 - [📚](https://hexdocs.pm/acumen/) - ACME client for certificate management with Let's Encrypt and other ACME servers
+* [acumen](https://github.com/jtdowney/acumen) ⭐ 7 | 🐛 0 | 🌐 Gleam | 📅 2026-11-12 - [📚](https://hexdocs.pm/acumen/) - ACME client for certificate management with Let's Encrypt and other ACME servers
 * [kmh](https://github.com/mdarse/kmh) ⭐ 0 | 🐛 0 | 🌐 Gleam | 📅 2024-09-08 - [📚](https://hexdocs.pm/kmh/) - Implementation of Knuth’s multiplicative hashing (useful for ID obfuscation, etc.)
 
 ### Data Structures
 
-* [gleam\_stdlib](https://github.com/gleam-lang/stdlib) ⭐ 714 | 🐛 32 | 🌐 Gleam | 📅 2026-11-21 - [📚](https://hexdocs.pm/gleam_stdlib/) - A standard library for the Gleam programming language
+* [gleam\_stdlib](https://github.com/gleam-lang/stdlib) ⭐ 715 | 🐛 32 | 🌐 Gleam | 📅 2026-11-21 - [📚](https://hexdocs.pm/gleam_stdlib/) - A standard library for the Gleam programming language
 * [argamak](https://github.com/tynanbe/argamak) ⭐ 38 | 🐛 0 | 🌐 Gleam | 📅 2024-02-18 - [📚](https://hexdocs.pm/argamak/) - A tensor library for the Gleam programming language
 * [gleamy\_structures](https://github.com/schurhammer/gleamy_structures/) ⭐ 35 | 🐛 1 | 🌐 Gleam | 📅 2026-11-08 - [📚](https://hexdocs.pm/gleamy_structures/) - Data structures in pure Gleam! Including tree, heap, non empty list, map, set, and priority queue.
 * [act](https://github.com/MystPi/act) ⭐ 30 | 🐛 0 | 🌐 Gleam | 📅 2025-12-01 - [📚](https://hexdocs.pm/act/) - Compose stateful actions to simulate mutable state
@@ -150,7 +150,7 @@ Looking for something to build? Check out [the suggestions list][suggestions].
 
 * [gcourier](https://github.com/gideongrinberg/gcourier) ⭐ 17 | 🐛 8 | 🌐 Gleam | 📅 2026-04-19 - [📚](https://hexdocs.pm/gcourier/) - Send emails from Gleam using SMTP
 * [gleam\_sendgrid](https://github.com/lpil/gleam_sendgrid) ⭐ 15 | 🐛 0 | 🌐 Gleam | 📅 2026-04-19 - [📚](https://hexdocs.pm/gleam_sendgrid/) - Send emails from Gleam with SendGrid
-* [plunk](https://github.com/aosasona/plunk.gleam) ⭐ 12 | 🐛 2 | 🌐 Gleam | 📅 2025-06-04 - [📚](https://hexdocs.pm/plunk/) - A Gleam library to send emails, manage contacts etc. using the Plunk API
+* [plunk](https://github.com/aosasona/plunk.gleam) ⭐ 12 | 🐛 2 | 🌐 Gleam | 📅 2026-11-28 - [📚](https://hexdocs.pm/plunk/) - A Gleam library to send emails, manage contacts etc. using the Plunk API
 * [zeptomail](https://github.com/lpil/zeptomail) ⭐ 7 | 🐛 0 | 🌐 Gleam | 📅 2025-12-28 - [📚](https://hexdocs.pm/zeptomail/) - A wrapper for ZeptoMail's transactional email API
 
 ### Erlang and OTP
@@ -185,7 +185,7 @@ Looking for something to build? Check out [the suggestions list][suggestions].
 
 * [jot](https://github.com/lpil/jot) ⭐ 65 | 🐛 6 | 🌐 Gleam | 📅 2026-09-29 - [📚](https://hexdocs.pm/jot/) - A parser for Djot, a markdown-like language
 * [tom](https://github.com/lpil/tom) ⭐ 42 | 🐛 6 | 🌐 Gleam | 📅 2026-04-30 - [📚](https://hexdocs.pm/tom/) - A pure Gleam TOML parser!
-* [commonmark](https://github.com/mscharley/gleam-commonmark) ⭐ 32 | 🐛 14 | 🌐 Gleam | 📅 2026-11-27 - [📚](https://hexdocs.pm/commonmark/) - CommonMark implementation for Gleam, for the BEAM or JS
+* [commonmark](https://github.com/mscharley/gleam-commonmark) ⭐ 32 | 🐛 14 | 🌐 Gleam | 📅 2026-11-28 - [📚](https://hexdocs.pm/commonmark/) - CommonMark implementation for Gleam, for the BEAM or JS
 * [cymbal](https://github.com/lpil/cymbal) ⭐ 20 | 🐛 2 | 🌐 Gleam | 📅 2026-03-09 - [📚](https://hexdocs.pm/cymbal/) - Build YAML in Gleam!
 * [xmb](https://github.com/lpil/xmb) ⭐ 12 | 🐛 0 | 🌐 Gleam | 📅 2025-04-06 - [📚](https://hexdocs.pm/xmb/) - A tiny XML builder for Gleam
 * [gsv](https://github.com/bcpeinhardt/gsv) ⭐ 0 | 🐛 0 | 📅 2025-08-29 - [📚](https://hexdocs.pm/gsv/) - A simple csv parser and generator written in gleam
@@ -251,7 +251,7 @@ Looking for something to build? Check out [the suggestions list][suggestions].
 
 ### JSON
 
-* [gleam\_json](https://github.com/gleam-lang/json) ⭐ 149 | 🐛 7 | 🌐 Gleam | 📅 2026-05-04 - [📚](https://hexdocs.pm/gleam_json/) - Work with JSON in Gleam
+* [gleam\_json](https://github.com/gleam-lang/json) ⭐ 150 | 🐛 7 | 🌐 Gleam | 📅 2026-05-04 - [📚](https://hexdocs.pm/gleam_json/) - Work with JSON in Gleam
 * [json\_typedef](https://github.com/lpil/json-typedef) ⭐ 50 | 🐛 3 | 🌐 Gleam | 📅 2026-04-19 - [📚](https://hexdocs.pm/json_typedef/) - Work with JSON using a schema! RFC8927
 * [squirtle](https://github.com/alii/squirtle) ⭐ 11 | 🐛 0 | 🌐 Gleam | 📅 2026-07-29 - [📚](https://hexdocs.pm/squirtle/) - A JSON Patch (RFC 6902) implementation in Gleam
 
@@ -277,8 +277,8 @@ Looking for something to build? Check out [the suggestions list][suggestions].
 
 ### Networking
 
-* [glisten](https://github.com/rawhat/glisten) ⭐ 100 | 🐛 17 | 🌐 Gleam | 📅 2026-06-27 - [📚](https://hexdocs.pm/glisten/) - a shiny Gleam TCP/SSL server
-* [mug](https://github.com/lpil/mug) ⭐ 38 | 🐛 4 | 🌐 Gleam | 📅 2025-09-09 - [📚](https://hexdocs.pm/mug/) - A TCP client for Gleam!
+* [glisten](https://github.com/rawhat/glisten) ⭐ 101 | 🐛 17 | 🌐 Gleam | 📅 2026-06-27 - [📚](https://hexdocs.pm/glisten/) - a shiny Gleam TCP/SSL server
+* [mug](https://github.com/lpil/mug) ⭐ 39 | 🐛 4 | 🌐 Gleam | 📅 2025-09-09 - [📚](https://hexdocs.pm/mug/) - A TCP client for Gleam!
 * [nessie](https://github.com/ckreiling/nessie) ⭐ 8 | 🐛 2 | 🌐 Gleam | 📅 2024-04-07 - [📚](https://hexdocs.pm/nessie/) - Gleam bindings for Erlang's built-in DNS resolution modules.
 * [ftpasta](https://codeberg.org/Deepfriedice/FTPasta) - [📚](https://hexdocs.pm/ftpasta/) - A simple to use wrapper around Erlang's built-in ftp module.
 
@@ -321,7 +321,7 @@ Looking for something to build? Check out [the suggestions list][suggestions].
 
 ### SDKs
 
-* [bucket](https://github.com/lpil/bucket) ⭐ 47 | 🐛 1 | 🌐 Gleam | 📅 2026-07-06 - [📚](https://hexdocs.pm/bucket/) - Gleam S3 API client, suitable for AWS S3, Garage, Minio, Storj, Backblaze B2, Cloudflare R2, Ceph, Wasabi, and so on!
+* [bucket](https://github.com/lpil/bucket) ⭐ 47 | 🐛 3 | 🌐 Gleam | 📅 2026-07-06 - [📚](https://hexdocs.pm/bucket/) - Gleam S3 API client, suitable for AWS S3, Garage, Minio, Storj, Backblaze B2, Cloudflare R2, Ceph, Wasabi, and so on!
 * [openfeature](https://github.com/horvathandris/openfeature-gleam-sdk) ⭐ 4 | 🐛 2 | 🌐 Gleam | 📅 2025-11-24 - [📚](https://hexdocs.pm/openfeature/) - The Gleam SDK for the OpenFeature specification.
 * [wechat\_dev\_tools](https://github.com/kaiwu/wechat_dev_tools) ⭐ 1 | 🐛 0 | 🌐 Less | 📅 2026-11-19 - [📚](https://hexdocs.pm/wechat_dev_tools/) - Tools to develop wechat miniprogram in gleam
 * [weapp](https://github.com/kaiwu/weapp) ⭐ 0 | 🐛 0 | 🌐 Gleam | 📅 2026-11-19 - [📚](https://hexdocs.pm/weapp/) - Gleam bindings for wechat miniprogram, a.k.a weapp
@@ -332,7 +332,7 @@ Looking for something to build? Check out [the suggestions list][suggestions].
 * [dime](https://github.com/horvathandris/dime) ⭐ 13 | 🐛 1 | 🌐 Gleam | 📅 2026-07-20 - [📚](https://hexdocs.pm/dime/) - A ISO-4217 currency library for Gleam
 * [phony](https://github.com/massivefermion/phony) ⭐ 11 | 🐛 0 | 🌐 Gleam | 📅 2026-02-22 - [📚](https://hexdocs.pm/phony/) - An international phone number validator
 * [glisbn](https://github.com/solar05/glisbn) ⭐ 4 | 🐛 0 | 🌐 Gleam | 📅 2026-05-21 - [📚](https://hexdocs.pm/glisbn/) - A ISBN utility library for Gleam.
-* [thirtytwo](https://github.com/jtdowney/thirtytwo) ⭐ 1 | 🐛 0 | 🌐 Gleam | 📅 2026-11-12 - [📚](https://hexdocs.pm/thirtytwo/) - Base32 encoding and decoding
+* [thirtytwo](https://github.com/jtdowney/thirtytwo) ⭐ 2 | 🐛 0 | 🌐 Gleam | 📅 2026-11-12 - [📚](https://hexdocs.pm/thirtytwo/) - Base32 encoding and decoding
 
 ### TUI
 
@@ -400,7 +400,7 @@ Looking for something to build? Check out [the suggestions list][suggestions].
 
 Compilers for Gleam and compilers written in Gleam.
 
-* [gleam-lang/gleam](https://github.com/gleam-lang/gleam) ⭐ 22,121 | 🐛 216 | 🌐 Rust | 📅 2026-11-27 - The Gleam compiler.
+* [gleam-lang/gleam](https://github.com/gleam-lang/gleam) ⭐ 22,130 | 🐛 216 | 🌐 Rust | 📅 2026-11-28 - The Gleam compiler.
 * [gleam-lang/example-lisp-interpreter](https://github.com/gleam-lang/example-lisp-interpreter/) ⭐ 52 | 🐛 0 | 🌐 Gleam | 📅 2025-03-27 - A toy Lisp interpreter in Gleam.
 
 ### Web applications
@@ -453,7 +453,7 @@ Websites with Gleam related content.
 ### Courses
 
 * [Exercism's Gleam track](https://github.com/exercism/gleam/) ⭐ 120 | 🐛 28 | 🌐 Gleam | 📅 2026-11-27 - Crowd-sourced code mentorship. Practice having thoughtful conversations about code.
-* [tanklesxl/gladvent](https://github.com/tanklesxl/gladvent) ⭐ 71 | 🐛 8 | 🌐 Gleam | 📅 2026-11-27 - An `Advent of Code` runner for Gleam, targeting Erlang.
+* [tanklesxl/gladvent](https://github.com/tanklesxl/gladvent) ⭐ 72 | 🐛 8 | 🌐 Gleam | 📅 2026-11-27 - An `Advent of Code` runner for Gleam, targeting Erlang.
 
 ### Talks
 
@@ -475,4 +475,4 @@ Websites with Gleam related content.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

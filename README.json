@@ -777,7 +777,7 @@
                 "open_issues": 0,
                 "owner": "jtdowney",
                 "repo": "acumen",
-                "stars": 6,
+                "stars": 7,
                 "topics": [
                   "acme",
                   "cryptography",
@@ -831,7 +831,7 @@
                 "open_issues": 32,
                 "owner": "gleam-lang",
                 "repo": "stdlib",
-                "stars": 714,
+                "stars": 715,
                 "topics": [
                   "gleam",
                   "stdlib",
@@ -1388,7 +1388,7 @@
                 "id": 702106488,
                 "language": "Gleam",
                 "license": null,
-                "last_commit": "2025-06-04T16:35:12Z",
+                "last_commit": "2026-11-28T19:38:50Z",
                 "open_issues": 2,
                 "owner": "aosasona",
                 "repo": "plunk.gleam",
@@ -1904,7 +1904,7 @@
                 "id": 807142882,
                 "language": "Gleam",
                 "license": "MPL-2.0",
-                "last_commit": "2026-11-27T13:24:18Z",
+                "last_commit": "2026-11-28T13:47:45Z",
                 "open_issues": 14,
                 "owner": "mscharley",
                 "repo": "gleam-commonmark",
@@ -2775,7 +2775,7 @@
                 "open_issues": 7,
                 "owner": "gleam-lang",
                 "repo": "json",
-                "stars": 149,
+                "stars": 150,
                 "topics": [
                   "gleam",
                   "json"
@@ -3136,7 +3136,7 @@
                 "open_issues": 17,
                 "owner": "rawhat",
                 "repo": "glisten",
-                "stars": 100,
+                "stars": 101,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:31:01.185Z"
@@ -3157,7 +3157,7 @@
                 "open_issues": 4,
                 "owner": "lpil",
                 "repo": "mug",
-                "stars": 38,
+                "stars": 39,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:31:01.185Z"
@@ -3621,7 +3621,7 @@
                 "language": "Gleam",
                 "license": null,
                 "last_commit": "2026-07-06T09:56:32Z",
-                "open_issues": 1,
+                "open_issues": 3,
                 "owner": "lpil",
                 "repo": "bucket",
                 "stars": 47,
@@ -3818,7 +3818,7 @@
                 "open_issues": 0,
                 "owner": "jtdowney",
                 "repo": "thirtytwo",
-                "stars": 1,
+                "stars": 2,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:31:01.185Z"
@@ -4697,11 +4697,11 @@
                 "id": 62341543,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T21:16:46Z",
+                "last_commit": "2026-11-28T13:01:46Z",
                 "open_issues": 216,
                 "owner": "gleam-lang",
                 "repo": "gleam",
-                "stars": 22121,
+                "stars": 22130,
                 "topics": [
                   "compiler",
                   "erlang",
@@ -5288,7 +5288,7 @@
                 "open_issues": 8,
                 "owner": "TanklesXL",
                 "repo": "gladvent",
-                "stars": 71,
+                "stars": 72,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:31:01.185Z"
@@ -5303,7 +5303,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:01:44.470Z",
+    "last_updated": "2026-11-29T07:40:56.852Z",
     "original_repository_info": {
       "archived": false,
       "description": "💯 A collection of Gleam libraries, projects, and resources",
